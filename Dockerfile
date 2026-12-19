@@ -1,6 +1,6 @@
 # Build image
 
-FROM clojure:temurin-25-tools-deps-trixie-slim@sha256:fd829a37c6833872889e603ecf5c555a8d7133729253e0ed53d6669edeb3cc09 AS builder
+FROM clojure:temurin-25-tools-deps-trixie-slim@sha256:2371c86b75f39f94bf223814f648f9954faa6e23716b30f9533aee89ada460dd AS builder
 
 # Install node.js
 RUN apt-get update && apt-get install -y curl && \
